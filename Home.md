@@ -5,3 +5,4 @@
 
 28.9. Spinavy Linux nechce jet na VirtualBoxu
 28.9. 20:24 instalace Ubuntu 15.10 úspěšná
+28.9. 20:45 Potřeba Ubuntu 64bit verze
