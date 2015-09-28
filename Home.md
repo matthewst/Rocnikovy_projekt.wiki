@@ -3,4 +3,5 @@
 <h3>https://www.alfresco.com/ - stránka na download Alfresca</h3>
 <h3>http://alfresco.cz/ - informace o Alfrescu</h3>
 
-Spinavy Linux nechce jet na VirtualBoxu
+28.9. Spinavy Linux nechce jet na VirtualBoxu
+28.9. 20:24 instalace Ubuntu 15.10 úspěšná
