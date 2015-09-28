@@ -2,3 +2,5 @@
 <h2>Odkazy:</h2>
 <h3>https://www.alfresco.com/ - stránka na download Alfresca</h3>
 <h3>http://alfresco.cz/ - informace o Alfrescu</h3>
+
+Spinavy Linux nechce jet na VirtualBoxu
